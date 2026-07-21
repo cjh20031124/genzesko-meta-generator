@@ -1,0 +1,444 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#91d7f2" />
+    <meta
+      name="description"
+      content="Generate complete Open Graph and social sharing meta tags with live validation and preview."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Genzesko Meta Generator" />
+    <meta
+      property="og:description"
+      content="Generate complete Open Graph and social sharing meta tags with live validation and preview."
+    />
+    <meta property="og:image" content="https://cjh20031124.github.io/genzesko-meta-generator/assets/genzesko-og-cover.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Genzesko Meta Generator" />
+    <meta
+      name="twitter:description"
+      content="Generate complete Open Graph and social sharing meta tags with live validation and preview."
+    />
+    <meta name="twitter:image" content="https://cjh20031124.github.io/genzesko-meta-generator/assets/genzesko-og-cover.png" />
+    <title>Genzesko Meta Generator — Better Link Previews</title>
+    <link rel="icon" href="assets/genzesko-favicon.png" type="image/png" />
+    <link rel="apple-touch-icon" href="assets/genzesko-favicon.png" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="site-config.js" defer></script>
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#generator-details">Skip to generator</a>
+
+    <header class="site-header shell">
+      <a class="brand" href="#top" aria-label="Genzesko Meta Generator home">
+        <img class="brand-logo" src="assets/genzesko-logo-header.png" alt="Genzesko Meta Generator" />
+      </a>
+
+      <nav class="header-nav" aria-label="Primary navigation">
+        <a href="#generator-details">Generator</a>
+        <a href="#how-it-works">How it works</a>
+        <a class="header-contact-link" href="#contact" aria-label="Contact">
+          <span>Contact</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v12H8l-4 3V5Z"></path><path d="m5 7 7 5 7-5"></path></svg>
+        </a>
+        <a id="header-github-link" class="nav-button" href="#contact">GitHub ↗</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero shell" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow">Open Source</p>
+          <h1 id="hero-title">Live Preview Your Meta Tags</h1>
+          <p class="hero-text">
+            Generate complete Open Graph, SEO, and X/Twitter metadata with a guided form, instant quality checks, and a realistic
+            social preview.
+          </p>
+          <div class="hero-counter" aria-live="polite">
+            <strong id="meta-generation-count">0</strong>
+            <span>meta tags generated</span>
+          </div>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#generator-details">Build my meta tags</a>
+            <a class="button button-secondary" href="#how-it-works">See how it works</a>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-label="Example social sharing preview">
+          <div class="floating-tag floating-tag-one">&lt;meta /&gt;</div>
+          <div class="floating-tag floating-tag-two">100% static</div>
+          <article class="mini-preview-card">
+            <img src="assets/og-preview.svg" alt="Abstract OG Meta Generator preview artwork" />
+            <div>
+              <p>genzesko.my</p>
+              <h2>Better previews. Fewer surprises.</h2>
+              <span>Create clean social meta tags in minutes.</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="how-it-works" class="how-section shell" aria-labelledby="how-title">
+        <div class="section-heading section-heading-compact">
+          <div>
+            <p class="eyebrow">How it works</p>
+            <h2 id="how-title">From blank fields to polished preview.</h2>
+          </div>
+        </div>
+
+        <div class="steps-grid">
+          <article class="step-card">
+            <span>1</span>
+            <h3>Add your page details</h3>
+            <p>Enter the title, description, canonical URL, image URL, and site name.</p>
+          </article>
+          <article class="step-card">
+            <span>2</span>
+            <h3>Check the preview</h3>
+            <p>See how your content may appear and fix quality warnings before publishing.</p>
+          </article>
+          <article class="step-card">
+            <span>3</span>
+            <h3>Copy into your head</h3>
+            <p>Paste the generated tags inside the <code>&lt;head&gt;</code> element of your page.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="generator-details" class="generator-section shell" aria-labelledby="generator-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Generator</p>
+            <h2 id="generator-title">Fill it once. Copy it everywhere.</h2>
+          </div>
+          <p>
+            Required fields are marked with <span aria-hidden="true">*</span>. Your information stays in
+            your browser and is never uploaded.
+          </p>
+        </div>
+
+        <div class="generator-layout">
+          <form id="meta-form" class="form-panel" novalidate>
+            <div class="panel-title-row">
+              <div>
+                <span class="step-badge">01</span>
+                <h3>Your page details</h3>
+              </div>
+              <button class="text-button" id="load-example-button" type="button">Load example</button>
+            </div>
+
+            <div class="form-grid">
+              <div class="field field-full" data-field-wrapper="title">
+                <div class="label-row">
+                  <label for="page-title">Page title <span aria-hidden="true">*</span></label>
+                  <button
+                    class="tip-button"
+                    type="button"
+                    data-tip="Lead with the page or product name, then add the main benefit. Aim for 35–70 characters."
+                    aria-label="Show title writing tip"
+                  >
+                    <span aria-hidden="true">?</span>
+                  </button>
+                </div>
+                <div class="input-shell">
+                  <input
+                    id="page-title"
+                    name="title"
+                    type="text"
+                    maxlength="120"
+                    placeholder="Taskly — Plan projects without the chaos"
+                    autocomplete="off"
+                    required
+                  />
+                  <span class="character-count" data-count-for="page-title">0/70</span>
+                </div>
+                <p class="field-message" id="page-title-message" aria-live="polite"></p>
+              </div>
+
+              <div class="field field-full" data-field-wrapper="description">
+                <div class="label-row">
+                  <label for="page-description">Page description <span aria-hidden="true">*</span></label>
+                  <button
+                    class="tip-button"
+                    type="button"
+                    data-tip="Explain what the page offers, who it helps, and why it matters. Aim for 80–160 characters."
+                    aria-label="Show description writing tip"
+                  >
+                    <span aria-hidden="true">?</span>
+                  </button>
+                </div>
+                <div class="input-shell input-shell-textarea">
+                  <textarea
+                    id="page-description"
+                    name="description"
+                    maxlength="240"
+                    rows="4"
+                    placeholder="A calm project workspace for small teams to plan tasks, track deadlines, and ship work together."
+                    required
+                  ></textarea>
+                  <span class="character-count" data-count-for="page-description">0/160</span>
+                </div>
+                <p class="field-message" id="page-description-message" aria-live="polite"></p>
+              </div>
+
+              <div class="field field-full" data-field-wrapper="url">
+                <div class="label-row">
+                  <label for="page-url">Canonical page URL <span aria-hidden="true">*</span></label>
+                  <button
+                    class="tip-button"
+                    type="button"
+                    data-tip="Use the final public HTTPS URL without temporary preview domains or tracking parameters."
+                    aria-label="Show canonical URL tip"
+                  >
+                    <span aria-hidden="true">?</span>
+                  </button>
+                </div>
+                <input
+                  id="page-url"
+                  name="url"
+                  type="url"
+                  inputmode="url"
+                  placeholder="https://example.com/product"
+                  required
+                />
+                <p class="field-message" id="page-url-message" aria-live="polite"></p>
+              </div>
+
+              <div class="field field-full" data-field-wrapper="image">
+                <div class="label-row">
+                  <label for="image-url">Public preview image URL <span aria-hidden="true">*</span></label>
+                  <button
+                    class="tip-button"
+                    type="button"
+                    data-tip="Use a public HTTPS image. A 1200 × 630 image is a reliable starting point for a large social card."
+                    aria-label="Show image URL tip"
+                  >
+                    <span aria-hidden="true">?</span>
+                  </button>
+                </div>
+                <input
+                  id="image-url"
+                  name="image"
+                  type="url"
+                  inputmode="url"
+                  placeholder="https://example.com/og-image.jpg"
+                  required
+                />
+                <p class="field-message" id="image-url-message" aria-live="polite"></p>
+              </div>
+
+              <div class="field" data-field-wrapper="siteName">
+                <div class="label-row">
+                  <label for="site-name">Site name <span aria-hidden="true">*</span></label>
+                  <button
+                    class="tip-button"
+                    type="button"
+                    data-tip="Use your brand, publication, product, or organization name."
+                    aria-label="Show site name tip"
+                  >
+                    <span aria-hidden="true">?</span>
+                  </button>
+                </div>
+                <input
+                  id="site-name"
+                  name="siteName"
+                  type="text"
+                  maxlength="80"
+                  placeholder="Taskly"
+                  required
+                />
+                <p class="field-message" id="site-name-message" aria-live="polite"></p>
+              </div>
+
+              <div class="field">
+                <label for="content-type">Content type</label>
+                <select id="content-type" name="type">
+                  <option value="website">Website</option>
+                  <option value="article">Article</option>
+                  <option value="profile">Profile</option>
+                  <option value="product">Product</option>
+                  <option value="video.other">Video</option>
+                </select>
+              </div>
+
+              <details class="advanced-fields field-full">
+                <summary>Optional details <span>Improve accessibility and platform coverage</span></summary>
+                <div class="advanced-grid">
+                  <div class="field field-full">
+                    <label for="image-alt">Image alt text</label>
+                    <input
+                      id="image-alt"
+                      name="imageAlt"
+                      type="text"
+                      maxlength="200"
+                      placeholder="Taskly dashboard showing project cards and deadlines"
+                    />
+                  </div>
+
+                  <div class="field">
+                    <label for="locale">Locale</label>
+                    <input id="locale" name="locale" type="text" value="en_US" placeholder="en_US" />
+                  </div>
+
+                  <div class="field">
+                    <label for="twitter-handle">X/Twitter handle</label>
+                    <input
+                      id="twitter-handle"
+                      name="twitterHandle"
+                      type="text"
+                      placeholder="@yourbrand"
+                    />
+                  </div>
+
+                  <div class="field">
+                    <label for="theme-color">Theme color</label>
+                    <div class="color-field">
+                      <input id="theme-color" name="themeColor" type="color" value="#91d7f2" />
+                      <output id="theme-color-value" for="theme-color">#91d7f2</output>
+                    </div>
+                  </div>
+
+                  <div class="field">
+                    <label for="robots">Robots directive</label>
+                    <select id="robots" name="robots">
+                      <option value="index, follow">index, follow</option>
+                      <option value="noindex, follow">noindex, follow</option>
+                      <option value="noindex, nofollow">noindex, nofollow</option>
+                    </select>
+                  </div>
+                </div>
+              </details>
+            </div>
+
+            <div class="form-actions">
+              <button class="button button-secondary" id="check-button" type="button">
+                Check quality
+              </button>
+              <button class="button button-primary" id="generate-button" type="submit">
+                Generate meta code
+              </button>
+            </div>
+          </form>
+          <aside class="preview-panel" aria-labelledby="preview-title">
+            <div class="panel-title-row">
+              <div>
+                <span class="step-badge">02</span>
+                <h3 id="preview-title">Live preview</h3>
+              </div>
+              <span class="live-indicator"><span aria-hidden="true"></span> Live</span>
+            </div>
+
+            <div class="preview-tabs" role="tablist" aria-label="Preview platform">
+              <button class="preview-tab active" role="tab" aria-selected="true" data-platform="linkedin" type="button">
+                LinkedIn
+              </button>
+              <button class="preview-tab" role="tab" aria-selected="false" data-platform="x" type="button">
+                X
+              </button>
+              <button class="preview-tab" role="tab" aria-selected="false" data-platform="slack" type="button">
+                Slack
+              </button>
+            </div>
+
+            <div id="social-preview" class="social-preview platform-linkedin">
+              <div class="slack-message-context" aria-hidden="true">
+                <span class="slack-avatar">JH</span>
+                <div>
+                  <p><strong>Jiahui</strong><span>8:17 PM</span></p>
+                  <span id="slack-message-url" class="slack-message-url">↗ example.com/…</span>
+                </div>
+              </div>
+              <div class="preview-image-wrap">
+                <img id="preview-image" src="assets/og-preview.svg" alt="Social preview" />
+                <div id="preview-image-fallback" class="preview-image-fallback" hidden>
+                  <span>OG</span>
+                  <strong id="fallback-title">Your preview image</strong>
+                </div>
+              </div>
+              <div class="preview-content">
+                <p id="preview-domain" class="preview-domain">example.com</p>
+                <h4 id="preview-card-title">Your page title will appear here</h4>
+                <p id="preview-card-description">
+                  Add a clear description so people understand what they will find before opening your link.
+                </p>
+                <span id="preview-site-name" class="preview-site-name">Your site name</span>
+              </div>
+            </div>
+
+            <section class="quality-card" aria-labelledby="quality-title">
+              <div class="quality-header">
+                <div>
+                  <p class="quality-label">OG health score</p>
+                  <h4 id="quality-title"><span id="quality-score">0</span>/100</h4>
+                </div>
+                <div class="score-ring" id="score-ring" aria-hidden="true">
+                  <span id="score-ring-value">0%</span>
+                </div>
+              </div>
+              <ul id="quality-list" class="quality-list" aria-live="polite">
+                <li class="neutral">Complete the form to see recommendations.</li>
+              </ul>
+            </section>
+
+            <p class="preview-note">
+              Preview layouts are visual approximations. Platforms may crop images or truncate text differently.
+            </p>
+          </aside>
+        </div>
+      </section>
+
+      <section id="contact" class="contact-section shell" aria-labelledby="contact-title">
+        <div class="contact-card">
+          <div>
+            <p class="eyebrow">Open source</p>
+            <h2 id="contact-title">Built for the web community.</h2>
+            <p>
+              Found a bug or have an idea? Open an issue, contribute a pull request, or get in touch.
+            </p>
+          </div>
+          <div id="contact-links" class="contact-links" aria-label="Contact links"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer shell">
+      <p>© <span id="current-year"></span> <span id="footer-owner">Jiahui</span>.</p>
+      <a class="back-to-top" href="#top" aria-label="Back to top">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 11 6-6 6 6M12 5v14"></path></svg>
+      </a>
+    </footer>
+
+    <div id="tip-popover" class="tip-popover" role="status" aria-live="polite" hidden></div>
+
+    <dialog id="result-dialog" class="result-dialog" aria-labelledby="dialog-title">
+      <div class="dialog-header">
+        <div>
+          <p class="eyebrow">Ready to publish</p>
+          <h2 id="dialog-title">Your meta tags are complete.</h2>
+        </div>
+        <button id="close-dialog-button" class="icon-button" type="button" aria-label="Close dialog">×</button>
+      </div>
+
+      <div class="dialog-grid">
+        <section>
+          <h3>Share preview</h3>
+          <div id="dialog-preview" class="social-preview platform-linkedin dialog-preview-card"></div>
+        </section>
+
+        <section>
+          <div class="code-heading">
+            <h3>Generated code</h3>
+            <button id="copy-code-button" class="button button-primary button-small" type="button">Copy code</button>
+          </div>
+          <pre class="code-block"><code id="generated-code"></code></pre>
+          <p id="copy-status" class="copy-status" aria-live="polite"></p>
+        </section>
+      </div>
+    </dialog>
+
+    <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+  </body>
+</html>
